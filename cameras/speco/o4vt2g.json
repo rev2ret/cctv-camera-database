@@ -64,6 +64,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "fixed 2.8mm lens",
     "ONVIF Profile G/S/T conformant",

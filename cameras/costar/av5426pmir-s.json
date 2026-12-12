@@ -76,6 +76,7 @@
     "outdoor"
   ],
   "weight_g": 1230,
+  "ndaa_compliant": true,
   "features": [
     "5MP outdoor bullet (ConteraIP Bullet EX), die-cast aluminum IP66 / IK-10",
     "2.7-12mm F1.3 motorized remote focus/zoom P-iris lens",

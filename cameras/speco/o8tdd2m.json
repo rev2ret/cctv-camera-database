@@ -66,6 +66,7 @@
     "speaker": true,
     "two_way": true
   },
+  "ndaa_compliant": true,
   "features": [
     "ONVIF Profile G/M/S/T conformant",
     "motorized 2.8-12mm varifocal lens",

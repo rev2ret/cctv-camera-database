@@ -69,6 +69,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "32x optical zoom, 0-360 degree pan, -25 to 155 degree tilt",
     "ONVIF Profile G/S/T conformant",

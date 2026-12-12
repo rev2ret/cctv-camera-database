@@ -68,6 +68,7 @@
     "speaker": false,
     "two_way": true
   },
+  "ndaa_compliant": true,
   "features": [
     "25x optical zoom, endless (360-degree continuous) panning, -3 to 90 degree tilt",
     "ONVIF Profile G, S, and T conformant",

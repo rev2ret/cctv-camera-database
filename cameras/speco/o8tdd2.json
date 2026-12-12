@@ -72,6 +72,7 @@
     "speaker": true,
     "two_way": true
   },
+  "ndaa_compliant": true,
   "features": [
     "ONVIF Profile G, M, S, and T conformant",
     "built-in high-power red and blue lights for visual deterrence",

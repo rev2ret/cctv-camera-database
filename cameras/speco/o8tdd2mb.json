@@ -75,6 +75,7 @@
     "two_way": true
   },
   "operating_temp_c": "-40 to 60",
+  "ndaa_compliant": true,
   "features": [
     "Digital Deterrent: built-in speaker with preset/custom sounds (audio deterrence) plus high-power red and blue warning lights (visual deterrence)",
     "Advanced Analytics: line crossing with counting, intrusion detection, region entrance/exiting, face/person/vehicle classification, video tampering and scene change detection (with compatible Speco recorder)",

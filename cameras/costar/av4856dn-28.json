@@ -74,6 +74,7 @@
     "outdoor"
   ],
   "weight_g": 1000,
+  "ndaa_compliant": true,
   "features": [
     "4MP (2x1080p) dual-sensor MicroDome Duo, two independent 3-axis gimbals",
     "Two 2.8mm F2.0 M12 lenses with remote focus module",

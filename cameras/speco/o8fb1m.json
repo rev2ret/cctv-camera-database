@@ -67,6 +67,7 @@
     "speaker": true,
     "two_way": true
   },
+  "ndaa_compliant": true,
   "features": [
     "Flexible Intensifier low-light color",
     "motorized varifocal zoom",

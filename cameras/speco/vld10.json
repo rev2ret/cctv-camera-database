@@ -47,6 +47,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "HD-TVI / AHD / CVI / 960H (CVBS) analog output selectable over coax",
     "PAL/NTSC selectable",

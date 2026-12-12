@@ -69,6 +69,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "Flexible Intensifier low-light color",
     "IK07 impact rating",

@@ -67,6 +67,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "fixed 2.8mm lens",
     "6MP @ 30fps",

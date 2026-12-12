@@ -64,6 +64,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "White Light Intensifier (white-LED full-color day & night)",
     "True Day/Night (IR-cut filter)",

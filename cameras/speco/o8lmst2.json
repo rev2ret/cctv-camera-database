@@ -71,6 +71,7 @@
     "two_way": true
   },
   "operating_temp_c": "-30 to 60",
+  "ndaa_compliant": true,
   "features": [
     "8MP 180-degree multisensor with in-camera image stitching",
     "White Light Intensifier, 24/7 full color with white light (up to 65ft)",

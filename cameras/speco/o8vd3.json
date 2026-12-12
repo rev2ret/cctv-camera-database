@@ -72,6 +72,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "ONVIF Profile G, S, and T conformant",
     "IK10 vandal-resistant",

@@ -33,6 +33,7 @@
     "range_m": 30,
     "min_lux_color": 0.01
   },
+  "ndaa_compliant": true,
   "features": [
     "4-in-1 AHD/TVI/CVI/CVBS switchable",
     "Smart IR",

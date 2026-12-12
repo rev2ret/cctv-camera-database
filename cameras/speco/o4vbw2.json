@@ -65,6 +65,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "2.4GHz Wi-Fi (IEEE 802.11b/g/n)",
     "line crossing, object detection, region intrusion and video blurring detection",

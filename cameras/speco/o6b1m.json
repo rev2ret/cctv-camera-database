@@ -67,6 +67,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "ONVIF Profile G, S, and T conformant",
     "4x optical zoom motorized lens",

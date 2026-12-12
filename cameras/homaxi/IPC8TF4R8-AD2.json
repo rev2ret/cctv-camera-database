@@ -45,6 +45,7 @@
       "H.264"
     ]
   },
+  "ndaa_compliant": true,
   "features": [
     "AI-ISP for excellent noise reduction",
     "24/7 full-color imaging via AI-ISP technology",

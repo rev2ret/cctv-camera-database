@@ -69,6 +69,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "4x optical zoom motorized lens",
     "True WDR (120dB)",

@@ -66,6 +66,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "ONVIF Profile G/S/T conformant",
     "line crossing, region intrusion, loitering and tampering detection",

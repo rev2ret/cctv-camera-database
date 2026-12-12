@@ -78,6 +78,7 @@
     "two_way": false
   },
   "operating_temp_c": "-30 to 60",
+  "ndaa_compliant": true,
   "features": [
     "True WDR 120dB",
     "smart IR",

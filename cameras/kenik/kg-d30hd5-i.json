@@ -39,6 +39,7 @@
     "consumption_w": 5
   },
   "ip_rating": "IP67",
+  "ndaa_compliant": true,
   "features": [
     "4-in-1 AHD/TVI/CVI/CVBS switchable (5MP AHD/TVI, 4MP CVI, 960H analog)",
     "Sony STARVIS IMX335 sensor",

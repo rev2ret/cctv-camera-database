@@ -64,6 +64,7 @@
     "speaker": false,
     "two_way": false
   },
+  "ndaa_compliant": true,
   "features": [
     "motorized varifocal lens",
     "ONVIF Profile G/S/T conformant",

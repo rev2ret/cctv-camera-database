@@ -40,6 +40,7 @@
     "consumption_w": 8
   },
   "ip_rating": "IP67",
+  "ndaa_compliant": true,
   "features": [
     "4-in-1 AHD/TVI/CVI/CVBS switchable",
     "White-LED illuminator up to 20m",

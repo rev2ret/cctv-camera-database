@@ -75,6 +75,7 @@
     "outdoor"
   ],
   "weight_g": 430,
+  "ndaa_compliant": true,
   "features": [
     "5MP ultra low-profile MicroDome, IK-10 impact-resistant",
     "2.8mm F2.0 fixed M12 board lens with remote focus module",

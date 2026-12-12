@@ -65,6 +65,7 @@
     "speaker": true,
     "two_way": true
   },
+  "ndaa_compliant": true,
   "features": [
     "four-sensor 360-degree panoramic (no blind spots)",
     "IR illumination on all four sensors (~10m)",
